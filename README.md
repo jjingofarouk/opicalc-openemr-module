@@ -4,7 +4,7 @@ A source preview of an OpenEMR custom module for server-side drug search and pai
 
 ## Status
 
-PHP syntax and isolated unit tests pass using test doubles. Installation and behavior in a running OpenEMR instance still need verification. Use a disposable test instance before considering deployment. This module has not been approved or listed by OpenEMR.
+PHP syntax and isolated unit tests pass using test doubles. An isolated Composer installation using the OpenEMR installer plugin 0.1.5 placed the module in the expected directory and autoloaded both SDK and module classes. Installation and behavior in a running OpenEMR instance still need verification. Use a disposable test instance before considering deployment. This module has not been approved or listed by OpenEMR.
 
 ## Test installation
 
