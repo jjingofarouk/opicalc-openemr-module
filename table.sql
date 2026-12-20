@@ -1,0 +1,1 @@
+-- This module does not create or modify database tables.
